@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgba(208, 213, 246, 1);
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 50px;
+}
+
+.kartochka{
+  text-align: center;
+  width: 350px;
+  height: 453px;
+  border-radius: 10px;
+  background-color: white;
+  padding: 31px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+button{
+ background-color:  blue;
+ color: white;
+ width: 288px;
+ height:44px ;
+ padding: 6px;
+ border: none;
+ border-radius: 6px;
+
+}
+p{
+  color: rgb(40, 39, 38);
+}
+h2{
+  font-size: 71px;
+  margin-bottom: 25px;
+}
+.basic{
+  font-size: 18px;
+}
+.xarakteristika{
+  font-size: 15px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid gray;
+  padding: 15px 0;
+}
+.chiziq{
+  border-top: 2px solid gray;
+}
+
+
+.kartochka2 button{
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+.kartochka2{
+  background-color: rgb(115, 115, 216);
+   text-align: center;
+  width: 350px;
+  height: 453px;
+  border-radius: 10px;
+  padding: 31px;
+  color: white;
+}
+.xarakteristika2{font-size: 15px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid gray;
+  padding: 15px 0;
+  color: white;
+
+}
+.chiziq2{
+  border-top: 2px solid gray;
+  color: white;
+}
+.basic2{ font-size: 18px;
+  color: white;
+
+}
